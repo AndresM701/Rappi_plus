@@ -76,7 +76,7 @@ Se encontraron y corrigieron 100 pedidos duplicados, 80 registros sin producto, 
 - **Overview ejecutivo:** KPIs, evolución mensual, acumulado YTD y revenue vs. profit por producto.
 - **Detalle (drill-through):** pedidos por producto con profit en formato condicional (rojo/verde) y filtros sincronizados por fecha, categoría y país.
 
-🔗 **[Ver dashboard](PEGA_AQUI_TU_LINK)**
+🔗 **[Ver dashboard](https://drive.google.com/file/d/1jR6BvBleIK8VI0AbTcRQ-HsbrpoyHlGp/view?usp=sharing)**
 
 ---
 
